@@ -1,6 +1,8 @@
 # Cliffside Rush
 
 [![make.fun bounty](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/Ryanefri10/cliffside-rush/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/Ryanefri10/cliffside-rush/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000)
 
 A top-down racing game for the [make.fun best racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000): race 3 laps of a coastal cliff circuit against three rivals — VEX, MIRA and JUNO — through a hairpin and a chicane, with rubber-banding that keeps the field close, drifting, skid marks, and credits lost to hard off-track scrapes.
 
